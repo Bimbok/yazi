@@ -4,11 +4,6 @@ rev = "8f1d971"
 hash = "4fccaaf10c36dc2466e2438a386ff017"
 
 [[plugin.deps]]
-use = "yazi-rs/plugins:git"
-rev = "8f1d971"
-hash = "63b6c222bf2103b3023389dde5e2ecfe"
-
-[[plugin.deps]]
 use = "yazi-rs/plugins:full-border"
 rev = "8f1d971"
 hash = "3996fc74044bc44144b323686f887e1"
@@ -33,7 +28,17 @@ use = "yazi-rs/plugins:jump-to-char"
 rev = "8f1d971"
 hash = "ce67445ebb1bf3d97b8e44f50904b2c5"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "eaf6920"
+hash = "27ca02f49fd236b5cc7bf03c243859fe"
+
 [[flavor.deps]]
 use = "yazi-rs/flavors:dracula"
 rev = "f6b425a"
 hash = "c5e49b9e877ca29a3622ec2e35af0b2a"
+
+[[flavor.deps]]
+use = "bennyyip/gruvbox-dark"
+rev = "e5e1aef"
+hash = "eb88137cf13a796225254344bf6def2c"

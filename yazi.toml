@@ -10,6 +10,14 @@ edit = [
 open = [
 	{ run = 'xdg-open "$@"', desc = "Open" },
 ]
+zen = [
+	{ run = 'zen "$@"', orphan = true, desc = "Open in Zen Browser" },
+]
+
+[open]
+rules = [
+	{ name = "*.pdf", use = "zen" },
+]
 
 [mgr]
 linemode = "size_and_mtime"
@@ -28,3 +36,12 @@ image_alloc      = 536870912  # 512MB
 image_bound      = [ 10000, 10000 ]
 suppress_preload = false
 
+[[plugin.prepend_fetchers]]
+id   = "git"
+name = "*"
+run  = "git"
+
+[[plugin.prepend_fetchers]]
+id   = "git"
+name = "*/"
+run  = "git"

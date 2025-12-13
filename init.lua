@@ -1,4 +1,5 @@
 require("full-border"):setup()
+require("git"):setup()
 
 function Linemode:size_and_mtime()
 	local time = math.floor(self._file.cha.mtime or 0)
