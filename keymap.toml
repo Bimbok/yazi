@@ -26,3 +26,12 @@ desc = "Diff the selected with the hovered file"
 on   = "F"
 run  = "plugin jump-to-char"
 desc = "Jump to char"
+
+[[mgr.prepend_keymap]]
+on  = "q"
+run = "plugin confirm-quit"
+
+[[mgr.prepend_keymap]]
+on = ["R","b"]
+run = "plugin recycle-bin"
+desc = "Open Recycle Bin menu"

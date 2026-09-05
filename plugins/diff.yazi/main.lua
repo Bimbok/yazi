@@ -1,4 +1,4 @@
---- @since 25.2.7
+--- @since 26.8.15
 
 local function info(content)
 	return ya.notify {
@@ -9,14 +9,14 @@ local function info(content)
 end
 
 local selected_path = ya.sync(function()
-	for _, u in pairs(cx.active.selected) do
-		return u.cache or u
+	for _, f in pairs(cx.active.selected) do
+		return f.cache or f.url
 	end
 end)
 
 local hovered_path = ya.sync(function()
 	local h = cx.active.current.hovered
-	return h and (h.path or h.url) -- TODO: remove "or h.url"
+	return h and h.path
 end)
 
 return {

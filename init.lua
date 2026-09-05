@@ -1,5 +1,8 @@
 require("full-border"):setup()
-require("git"):setup()
+require("recycle-bin"):setup()
+require("git"):setup({
+	order = 1500,
+})
 
 function Linemode:size_and_mtime()
 	local time = math.floor(self._file.cha.mtime or 0)
